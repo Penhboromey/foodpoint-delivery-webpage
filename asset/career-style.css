@@ -1,0 +1,775 @@
+:root {
+    --red: #c21111;
+    --white: #ffffff;
+    --black: #000000;
+    --dark-red: #a50e0e;
+    --light-gray: #f8f9fa;
+    --border-color: #dee2e6;
+    --text-gray: #6c757d;
+}
+
+/* ==================== */
+/* BASE STYLES */
+/* ==================== */
+body {
+    font-family: 'Suwannaphum', 'Kantumruy Pro', sans-serif;
+    background-color: var(--white);
+    margin: 0;
+    padding: 0;
+}
+
+/* ==================== */
+/* NAVIGATION */
+/* ==================== */
+.navbar {
+    padding: 0.5rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.bg-red {
+    background-color: var(--red) !important;
+}
+
+.navbar-brand {
+    margin-left: 2rem;
+}
+
+.navbar-brand img {
+    height: 100px; 
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: scale(1.05);
+}
+
+/* Navigation Menu */
+.navbar-nav {
+    margin-right: 2rem;
+    gap: 0.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: var(--white) !important;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem !important;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s ease;
+    font-size: 1.5rem !important;
+}
+
+.navbar-nav .nav-link ion-icon {
+    font-size: 1.3rem;
+}
+
+/* Cart Link */
+.navbar-nav .cart-link ion-icon {
+    font-size: 2rem !important;
+}
+
+.navbar-nav .cart-link {
+    position: relative;
+    background: rgba(255,255,255,0.1);
+    margin-left: 1rem;
+    padding: 0.75rem !important;
+}
+
+.navbar-nav .cart-link::before {
+    content: '';
+    position: absolute;
+    left: -0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 20px;
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+    display: none;
+}
+
+.cart-link.has-items {
+    background: rgba(255,255,255,0.2);
+}
+
+.cart-count {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    background: var(--white);
+    color: var(--red);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Login Link */
+.navbar-nav .login-link {
+    background: var(--light-gray) !important;
+    color: var(--red) !important;
+    font-weight: 600;
+    margin-left: 0.5rem;
+    border: 1px solid var(--red);
+}
+
+.navbar-nav .login-link:hover {
+    background: var(--red) !important;
+    color: var(--white) !important;
+    transform: none !important;
+}
+
+/* Menu Hover Effects */
+.navbar-nav .nav-link:not(.login-link):not(.cart-link):hover {
+    background-color: var(--white);
+    color: var(--red) !important;
+    transform: translateY(-2px);
+}
+
+/* ==================== */
+/* CAREER PAGE STYLES */
+/* ==================== */
+
+/* Join Us Section */
+.join-us-section {
+    padding: 5rem 0; /* Increased padding */
+    background: var(--light-gray);
+    min-height: 70vh;
+}
+
+.join-us-header {
+    text-align: center;
+    margin-bottom: 4rem; /* Increased margin */
+}
+
+.join-us-header h1 {
+    font-size: 3rem !important; /* Increased from 2.5rem */
+    font-weight: 700;
+    color: var(--red);
+    margin-bottom: 1.5rem; /* Increased margin */
+}
+
+.join-us-header p {
+    font-size: 1.5rem !important; /* Increased from 1.2rem */
+    color: var(--text-gray);
+    max-width: 700px; /* Increased max-width */
+    margin: 0 auto;
+    line-height: 1.7; /* Increased line height */
+}
+
+.job-cards {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.job-card {
+    background: var(--white);
+    border-radius: 25px; /* Increased border radius */
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Enhanced shadow */
+    transition: all 0.4s ease;
+    max-width: 550px; /* Increased max-width */
+    width: 100%;
+    position: relative;
+    border: 4px solid transparent; /* Thicker border */
+}
+
+.job-card:hover {
+    transform: translateY(-12px) scale(1.03); /* Enhanced hover effect */
+    box-shadow: 0 25px 50px rgba(194, 17, 17, 0.4); /* Enhanced hover shadow */
+    border-color: var(--red);
+}
+
+.job-image-container {
+    position: relative;
+    overflow: hidden;
+    height: 350px; /* Increased height */
+}
+
+.job-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+    filter: brightness(0.9);
+}
+
+.job-card:hover .job-image {
+    transform: scale(1.1);
+    filter: brightness(1);
+}
+
+.job-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 0%, rgba(194, 17, 17, 0.15) 100%); /* Enhanced overlay */
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.job-card:hover .job-overlay {
+    opacity: 1;
+}
+
+.job-badge {
+    position: absolute;
+    top: 20px; /* Increased spacing */
+    right: 20px; /* Increased spacing */
+    background: var(--red);
+    color: var(--white);
+    padding: 10px 20px; /* Increased padding */
+    border-radius: 25px; /* Increased border radius */
+    font-size: 1rem !important; /* Increased font size */
+    font-weight: 700; /* Bolder font */
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.job-card:hover .job-badge {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.job-content {
+    padding: 2.5rem; /* Increased padding */
+    position: relative;
+}
+
+.job-title {
+    font-size: 1.8rem !important; /* Increased from 1.4rem */
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 1.5rem; /* Increased margin */
+    position: relative;
+}
+
+.job-title::after {
+    content: '';
+    position: absolute;
+    bottom: -12px; /* Increased spacing */
+    left: 0;
+    width: 60px; /* Increased width */
+    height: 4px; /* Thicker line */
+    background: var(--red);
+    transition: width 0.3s ease;
+}
+
+.job-card:hover .job-title::after {
+    width: 120px; /* Increased hover width */
+}
+
+.job-description {
+    color: var(--text-gray);
+    line-height: 1.8; /* Increased line height */
+    margin-bottom: 2rem; /* Increased margin */
+    font-size: 1.2rem !important; /* Increased from 1rem */
+}
+
+.btn-start {
+    background: var(--red);
+    color: var(--white);
+    border: none;
+    padding: 1rem 3rem; /* Increased padding */
+    border-radius: 12px; /* Increased border radius */
+    font-weight: 700; /* Bolder font */
+    transition: all 0.3s ease;
+    width: 100%;
+    font-size: 1.3rem !important; /* Increased from 1.1rem */
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-start::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); /* Enhanced shine effect */
+    transition: left 0.5s ease;
+}
+
+.btn-start:hover {
+    background: var(--dark-red);
+    transform: translateY(-4px); /* Enhanced hover lift */
+    box-shadow: 0 12px 25px rgba(194, 17, 17, 0.5); /* Enhanced hover shadow */
+}
+
+.btn-start:hover::before {
+    left: 100%;
+}
+
+/* ==================== */
+/* FOOTER */
+/* ==================== */
+.footer-section {
+    background: var(--red) !important;
+    border-top: 4px solid var(--dark-red);
+    padding: 2rem 0 1rem;
+}
+
+.footer-section .container {
+    font-size: 1.5rem;
+    max-width: none; 
+}
+
+/* Center all footer sections */
+.footer-section .row.align-items-start > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+}
+
+/* Footer Logo Section */
+.footer-section .col-md-3.text-center.text-md-start {
+    text-align: center !important;
+}
+
+.footer-logo {
+    display: inline-block;
+}
+
+.footer-logo img {
+    transition: transform 0.3s ease;
+    display: inline-block;
+    max-height: 150px;
+}
+
+.footer-logo:hover img {
+    transform: scale(1.05);
+}
+
+.footer-section .col-md-3.text-center.text-md-start p {
+    text-align: center !important;
+    margin: 1rem auto 0;
+    max-width: 300px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Download App Section */
+.download-app-section {
+    text-align: center;
+}
+
+.download-app-section h5 {
+    color: white;
+    font-size: 1.5rem !important;
+    margin-bottom: 1.2rem;
+}
+
+.app-badges {
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.app-badge {
+    display: block;
+    transition: all 0.3s ease;
+    width: 250px;
+}
+
+.app-badge:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+
+.app-badge img {
+    display: block;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+/* Social Icons */
+.social-icons {
+    max-width: 320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.social-icons h5 {
+    color: white;
+    margin-bottom: 1.2rem;
+    font-size: 1.5rem !important;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 2rem;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+    text-decoration: none;
+    background: var(--dark-red);
+    color: white;
+}
+
+/* Footer Menu */
+.footer-section .col-md-3.text-center.text-md-end {
+    text-align: center !important;
+}
+
+.footer-menu {
+    padding-top: 0.5rem;
+    text-align: center;
+}
+
+.footer-menu h5 {
+    margin-bottom: 1.2rem;
+    color: white;
+    font-size: 1.5rem !important;
+}
+
+.footer-menu a {
+    transition: all 0.3s ease;
+    padding: 0.25rem 0;
+    display: block;
+    font-size: 1.4rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+}
+
+.footer-menu a:hover {
+    color: white !important;
+    transform: translateX(5px);
+}
+
+.footer-menu li {
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.3rem;
+}
+
+.footer-menu li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.footer-menu ion-icon {
+    font-size: 1.4rem;
+    margin-right: 8px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Footer Bottom */
+.footer-section hr {
+    margin: 0 0 0.5rem;
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-section .text-center.small {
+    font-size: 1.25rem;
+    color: var(--light-gray);
+    padding-top: 0;
+}
+
+/* ==================== */
+/* RESPONSIVE DESIGN */
+/* ==================== */
+
+/* Large Devices (992px and up) */
+@media (min-width: 992px) {
+    .navbar-nav .nav-link ion-icon {
+        font-size: 1.3rem;
+    }
+
+    .navbar-nav .cart-link ion-icon {
+        font-size: 1.6rem;
+    }
+
+    .navbar-nav .cart-link::before {
+        display: block;
+    }
+}
+
+/* Medium Devices (768px - 991.98px) */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        text-align: center;
+        padding: 1rem 0;
+    }
+    
+    .navbar-nav {
+        margin-right: 0;
+        gap: 0.3rem;
+    }
+    
+    .navbar-nav .nav-link {
+        justify-content: center;
+        padding: 0.8rem 1rem !important;
+        margin: 0.2rem 0;
+        font-size: 1rem;
+    }
+    
+    .navbar-nav .cart-link::before {
+        display: none;
+    }
+    
+    .navbar-nav .cart-link {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+
+    .navbar-nav .cart-link ion-icon {
+        font-size: 1.5rem;
+    }
+    
+    .navbar-nav {
+        width: 100%;
+    }
+    
+    .nav-item {
+        width: 100%;
+    }
+    
+    .join-us-section {
+        padding: 4rem 0; /* Adjusted for tablet */
+    }
+    
+    .join-us-header h1 {
+        font-size: 2.5rem !important; /* Adjusted for tablet */
+    }
+    
+    .join-us-header p {
+        font-size: 1.3rem !important; /* Adjusted for tablet */
+    }
+    
+    .job-cards {
+        gap: 2rem; /* Adjusted gap */
+    }
+
+    .job-card {
+        max-width: 500px; /* Adjusted for tablet */
+    }
+
+    .job-image-container {
+        height: 300px; /* Adjusted for tablet */
+    }
+
+    /* Footer adjustments */
+    .footer-section .row > div {
+        margin-bottom: 2rem;
+    }
+    
+    .app-badges {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .app-badge {
+        width: 140px;
+    }
+}
+
+/* Small Devices (576px - 767.98px) */
+@media (max-width: 767.98px) {
+    .navbar-nav .nav-link {
+        font-size: 0.9rem;
+        padding: 0.6rem 0.8rem !important;
+    }
+    
+    .navbar-nav .nav-link ion-icon {
+        font-size: 1.2rem;
+    }
+
+    .navbar-nav .cart-link ion-icon {
+        font-size: 1.4rem;
+    }
+    
+    .join-us-header h1 {
+        font-size: 2.2rem !important; /* Adjusted for mobile */
+    }
+    
+    .join-us-header p {
+        font-size: 1.1rem !important; /* Adjusted for mobile */
+    }
+    
+    .job-card {
+        max-width: 100%;
+    }
+    
+    .job-image-container {
+        height: 350px; /* Maintain good height on mobile */
+    }
+    
+    .job-content {
+        padding: 2rem; /* Maintain good padding */
+    }
+
+    .job-title {
+        font-size: 1.6rem !important; /* Adjusted for mobile */
+    }
+
+    .job-description {
+        font-size: 1.1rem !important; /* Adjusted for mobile */
+    }
+
+    .btn-start {
+        font-size: 1.2rem !important; /* Adjusted for mobile */
+        padding: 0.9rem 2.5rem; /* Adjusted padding */
+    }
+    
+    /* Footer mobile styles */
+    .footer-section {
+        padding: 1.5rem 0 1rem;
+    }
+    
+    .footer-logo img {
+        max-height: 100px;
+    }
+    
+    .social-icons {
+        max-width: 100%;
+        gap: 0.6rem;
+    }
+    
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+}
+
+/* Extra Small Devices (575.98px and below) */
+@media (max-width: 575.98px) {
+    .navbar-brand {
+        margin-left: 1rem;
+    }
+
+    .navbar-brand img {
+        height: 60px;
+    }
+    
+    .navbar-nav .nav-link {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.7rem !important;
+    }
+    
+    .navbar-nav .nav-link ion-icon {
+        font-size: 1.1rem;
+    }
+
+    .navbar-nav .cart-link ion-icon {
+        font-size: 1.3rem;
+    }
+    
+    .join-us-section {
+        padding: 3rem 0; /* Adjusted for small mobile */
+    }
+    
+    .join-us-header h1 {
+        font-size: 2rem !important; /* Adjusted for small mobile */
+    }
+    
+    .join-us-header p {
+        font-size: 1rem !important; /* Adjusted for small mobile */
+    }
+    
+    .job-cards {
+        gap: 1.5rem;
+    }
+    
+    .job-image-container {
+        height: 250px; /* Adjusted for small mobile */
+    }
+    
+    .job-content {
+        padding: 1.5rem; /* Adjusted for small mobile */
+    }
+    
+    .job-title {
+        font-size: 1.4rem !important; /* Adjusted for small mobile */
+    }
+    
+    .job-description {
+        font-size: 1rem !important; /* Adjusted for small mobile */
+    }
+    
+    .btn-start {
+        padding: 0.8rem 2rem; /* Adjusted padding */
+        font-size: 1.1rem !important; /* Adjusted for small mobile */
+    }
+    
+    /* Footer small mobile */
+    .app-badges {
+        flex-direction: column;
+    }
+    
+    .app-badge {
+        width: 150px;
+    }
+    
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Very Small Devices (360px and below) */
+@media (max-width: 360px) {
+    .join-us-header h1 {
+        font-size: 1.8rem !important; /* Further adjusted for very small screens */
+    }
+    
+    .job-content {
+        padding: 1.25rem; /* Further adjusted padding */
+    }
+    
+    .job-title {
+        font-size: 1.3rem !important; /* Further adjusted for very small screens */
+    }
+    
+    .btn-start {
+        padding: 0.7rem 1.5rem; /* Further adjusted padding */
+        font-size: 1rem !important; /* Further adjusted for very small screens */
+    }
+    
+    .footer-section {
+        padding: 1rem 0 0.5rem;
+    }
+
+    .social-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .app-badge img {
+        height: 40px !important;
+    }
+}

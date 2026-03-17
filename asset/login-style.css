@@ -1,0 +1,593 @@
+:root {
+  --red: #c21111;
+  --white: #ffffff;
+  --black: #000000;
+  --dark-red: #a50e0e;
+  --light-gray: #f8f9fa;
+  --border-color: #dee2e6;
+  --text-gray: #6c757d;
+  --google-red: #DB4437;
+  --google-dark-red: #C53929;
+  --facebook-blue: #1877f2;
+  --facebook-dark-blue: #166fe5;
+}
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-body {
+  font-family: 'Suwannaphum', 'Kantumruy Pro', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Responsive Background Image */
+.login-bg-elements {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.login-bg-elements img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  filter: brightness(0.85);
+}
+
+/* Main Container - Responsive */
+.login-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Responsive Login Wrapper */
+.login-wrapper {
+  width: 100%;
+  max-width: 680px;
+  min-height: auto;
+}
+
+/* Responsive Login Card */
+.login-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  min-height: auto;
+}
+
+.login-title {
+  color: var(--red);
+  font-weight: 700;
+  font-size: 1.7rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.login-subtitle {
+  color: var(--text-gray);
+  font-size: 1rem;
+  margin-bottom: 0;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.form-label ion-icon {
+  color: var(--red);
+  font-size: 1.2rem;
+}
+
+.form-control {
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: var(--light-gray);
+  width: 100%;
+}
+
+.form-control:focus {
+  border-color: var(--red);
+  box-shadow: 0 0 0 0.2rem rgba(194, 17, 17, 0.15);
+  background: var(--white);
+}
+
+.form-control::placeholder {
+  color: #adb5bd;
+  font-size: 0.95rem;
+}
+
+/* Password Input Group */
+.password-input-group {
+  position: relative;
+  width: 100%;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-gray);
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.3s ease;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle:hover {
+  color: var(--red);
+}
+
+/* Remember Me & Forgot Password */
+.d-flex.justify-content-between.align-items-center {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.form-check-input:checked {
+  background-color: var(--red);
+  border-color: var(--red);
+}
+
+.form-check-label {
+  color: var(--text-gray);
+  font-size: 0.95rem;
+}
+
+.forgot-password {
+  color: var(--red);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.forgot-password:hover {
+  color: var(--dark-red);
+  text-decoration: underline;
+}
+
+/* Login Button */
+.btn-login {
+  background: var(--red);
+  border: none;
+  color: var(--white);
+  padding: 0.85rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  height: 55px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background: var(--dark-red);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(194, 17, 17, 0.3);
+}
+
+.btn-login:active {
+  transform: translateY(0);
+}
+
+/* Divider */
+.divider {
+  position: relative;
+  text-align: center;
+  color: var(--text-gray);
+  font-size: 1rem;
+  margin: 2rem 0;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border-color);
+}
+
+.divider span {
+  background: var(--white);
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Social Login Buttons */
+.social-login {
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.btn-google, .btn-facebook {
+  padding: 0.85rem 1.25rem;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  height: 55px;
+  font-size: 1rem;
+  flex: 1;
+  cursor: pointer;
+}
+
+.btn-google {
+  background: var(--google-red);
+  color: var(--white);
+  border-color: var(--google-red);
+}
+
+.btn-google:hover {
+  background: var(--google-dark-red);
+  border-color: var(--google-dark-red);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(219, 68, 55, 0.3);
+}
+
+.btn-google ion-icon {
+  font-size: 1.3rem;
+  color: var(--white);
+}
+
+.btn-facebook {
+  background: var(--facebook-blue);
+  color: var(--white);
+  border-color: var(--facebook-blue);
+}
+
+.btn-facebook:hover {
+  background: var(--facebook-dark-blue);
+  border-color: var(--facebook-dark-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 119, 242, 0.3);
+}
+
+.btn-facebook ion-icon {
+  font-size: 1.3rem;
+  color: var(--white);
+}
+
+/* Register Link */
+.register-text {
+  color: var(--text-gray);
+  margin-bottom: 0;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.register-link {
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.register-link:hover {
+  color: var(--dark-red);
+  text-decoration: underline;
+}
+
+/* ==================== */
+/* RESPONSIVE MEDIA QUERIES */
+/* ==================== */
+
+/* Large Desktop */
+@media (min-width: 1400px) {
+  .login-wrapper {
+    max-width: 500px;
+  }
+  
+  .login-card {
+    padding: 2.5rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .login-container {
+    justify-content: flex-end;
+    padding-right: 8rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1199px) and (min-width: 768px) {
+  .login-container {
+    justify-content: center;
+    padding: 2rem;
+  }
+  
+  .login-wrapper {
+    max-width: 450px;
+  }
+  
+  .login-card {
+    padding: 2rem;
+  }
+  
+  .login-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 767px) {
+  .login-container {
+    padding: 1rem;
+  }
+  
+  .login-wrapper {
+    max-width: 400px;
+  }
+  
+  .login-card {
+    padding: 1.5rem;
+    border-radius: 15px;
+  }
+  
+  .login-title {
+    font-size: 1.5rem;
+  }
+  
+  .login-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  /* Stack social buttons vertically on mobile */
+  .social-login {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .btn-google, .btn-facebook {
+    height: 50px;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 576px) {
+  .login-wrapper {
+    max-width: 100%;
+  }
+  
+  .login-card {
+    padding: 1.25rem;
+    border-radius: 12px;
+  }
+  
+  .login-title {
+    font-size: 1.4rem;
+  }
+  
+  .form-label {
+    font-size: 0.95rem;
+  }
+  
+  .form-control {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+  
+  .btn-login {
+    height: 50px;
+    font-size: 1rem;
+  }
+  
+  .btn-google, .btn-facebook {
+    height: 48px;
+    font-size: 0.95rem;
+  }
+  
+  .divider {
+    margin: 1.5rem 0;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 0.75rem;
+  }
+  
+  .login-card {
+    padding: 1rem;
+  }
+  
+  .login-title {
+    font-size: 1.3rem;
+  }
+  
+  .form-group {
+    margin-bottom: 1.25rem;
+  }
+  
+  .form-control {
+    padding: 0.7rem;
+  }
+  
+  .btn-login, .btn-google, .btn-facebook {
+    height: 46px;
+    font-size: 0.95rem;
+  }
+  
+  .register-text {
+    font-size: 0.9rem;
+  }
+}
+
+/* Very Small Mobile */
+@media (max-width: 360px) {
+  .login-container {
+    padding: 0.5rem;
+  }
+  
+  .login-card {
+    padding: 0.8rem;
+    border-radius: 10px;
+  }
+  
+  .login-title {
+    font-size: 1.2rem;
+  }
+  
+  .login-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .form-label {
+    font-size: 0.9rem;
+  }
+  
+  .form-control {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+  
+  .btn-login, .btn-google, .btn-facebook {
+    height: 44px;
+    font-size: 0.9rem;
+  }
+  
+  .register-text {
+    font-size: 0.85rem;
+  }
+}
+
+/* Background Image Responsive Fixes */
+@media (max-width: 768px) {
+  .login-bg-elements img {
+    object-position: center center;
+  }
+}
+
+@media (max-width: 576px) {
+  .login-bg-elements img {
+    object-position: center 30%;
+  }
+}
+
+/* Landscape Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+  .login-container {
+    padding: 0.5rem;
+  }
+  
+  .login-card {
+    padding: 1rem;
+    max-height: 95vh;
+    overflow-y: auto;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .btn-login, .btn-google, .btn-facebook {
+    height: 45px;
+  }
+}
+
+/* Animation for form elements */
+.form-control, .btn-login, .btn-google, .btn-facebook {
+  transition: all 0.3s ease;
+}
+
+/* Focus states for accessibility */
+.form-control:focus, .btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(194, 17, 17, 0.1);
+}
+
+/* Notification Styles */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 1000;
+  animation: slideIn 0.3s ease;
+  font-size: 0.95rem;
+  color: white;
+  max-width: 300px;
+}
+
+.notification.error {
+  background: #dc3545;
+}
+
+.notification.success {
+  background: #28a745;
+}
+
+@keyframes slideIn {
+  from { 
+    transform: translateX(100%); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateX(0); 
+    opacity: 1; 
+  }
+}

@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&family=Suwannaphum:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="asset/cart-style.css">
+    
+    <title>Cart - FoodPoint Delivery</title>
+    <link rel="icon" href="asset/image/logo-icon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-red">
+        <div class="container-fluid">
+            <!-- Logo on Left -->
+            <a class="navbar-brand" href="index.html">
+                <img src="asset/image/landscape-logo.png" alt="FoodPoint">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- All Menus on Right -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <!-- Main Navigation -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <ion-icon name="home-outline"></ion-icon>
+                            ទំព័រដើម
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="career.html">
+                            <ion-icon name="briefcase-outline"></ion-icon>
+                            ការងារ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactus.html">
+                            <ion-icon name="call-outline"></ion-icon>
+                            ទំនាក់ទំនង
+                        </a>
+                    </li>
+
+                    <!-- Cart with Separator -->
+                    <li class="nav-item">
+                        <a class="nav-link cart-link has-items" href="cart.html">
+                            <ion-icon name="cart-outline"></ion-icon>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                    
+                    <!-- Login -->
+                    <li class="nav-item">
+                        <a class="nav-link login-link" href="login.html">
+                            <ion-icon name="log-in-outline"></ion-icon>
+                            គណនី
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container cart-container">
+            <div class="cart-header">
+                <h1>ត្រួតពិនិត្យការបញ្ជាទិញ</h1>
+                <p>ពិនិត្យមុនពេលបញ្ជាទិញ</p>
+            </div>
+
+            <div class="cart-content">
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <div class="summary-header">
+                        <h2>ម្ហូបអាហារក្នុងរទេះ</h2>
+                        <button class="clear-cart" id="clearCartBtn">
+                            <ion-icon name="trash-outline"></ion-icon>
+                            លុបទាំងអស់
+                        </button>
+                    </div>
+                    
+                    <div class="cart-items" id="cartItemsContainer">
+                        <!-- Cart items will be dynamically loaded here -->
+                    </div>
+                </div>
+
+                <!-- Order Details -->
+                <div class="order-details">
+                    <h2>សេចក្តីសង្ខេប</h2>
+                    
+                    <!-- Delivery Timer -->
+                    <div class="delivery-timer">
+                        <div class="timer-label">ពេលវេលាដឹកជញ្ជូនប៉ាន់ស្មាន</div>
+                        <div class="timer-display">25:00</div>
+                    </div>
+
+                    <!-- Price Breakdown -->
+                    <div class="price-breakdown">
+                        <div class="price-row">
+                            <span class="price-label">តម្លៃម្ហូប</span>
+                            <span class="price-value" id="subtotalValue">$0.00</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="price-label">ថ្លៃដឹកជញ្ជូន</span>
+                            <span class="price-value" id="deliveryFeeValue">$1.00</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="price-label">ពន្ធដារ</span>
+                            <span class="price-value" id="taxValue">$0.00</span>
+                        </div>
+                        <div class="price-row total-row">
+                            <span class="price-label">សរុប</span>
+                            <span class="price-value" id="totalValue">$1.50</span>
+                        </div>
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div class="payment-methods">
+                        <h3>ជ្រើសរើសវិធីសាស្រ្តទូទាត់</h3>
+                        <div class="payment-options">
+                            <div class="payment-option" data-method="cash">
+                                <div class="payment-icon cash">
+                                    <ion-icon name="cash-outline"></ion-icon>
+                                </div>
+                                <span class="payment-label">លុយផ្ទាល់</span>
+                            </div>
+                            <div class="payment-option" data-method="aba">
+                                <div class="payment-icon aba">
+                                    <img src="asset/image/ABA Pay.jpg" alt="ABA" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                    <div class="payment-fallback" style="display: none;">
+                                        <ion-icon name="phone-portrait-outline"></ion-icon>
+                                    </div>
+                                </div>
+                                <span class="payment-label">ABA</span>
+                            </div>
+                            <div class="payment-option" data-method="acleda">
+                                <div class="payment-icon acleda">
+                                    <img src="asset/image/ACLEDA Pay.webp" alt="ACLEDA Pay" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                    <div class="payment-fallback" style="display: none;">
+                                        <ion-icon name="card-outline"></ion-icon>
+                                    </div>
+                                </div>
+                                <span class="payment-label">ACLEDA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QR Code Section (Hidden by default) -->
+                    <div class="qr-code-section" id="qrCodeSection" style="display: none;">
+                        <div class="qr-code-header">
+                            <h4>ស្កេន QR Code ដើម្បីទូទាត់</h4>
+                            <button class="close-qr" id="closeQr">
+                                <ion-icon name="close-outline"></ion-icon>
+                            </button>
+                        </div>
+                        <div class="qr-code-container">
+                            <div class="qr-code-placeholder">
+                                <div class="qr-code">
+                                    <div class="qr-image" id="qrImage">
+                                        <!-- QR code will be generated here -->
+                                    </div>
+                                    <div class="qr-amount" id="qrAmount">$0.00</div>
+                                </div>
+                            </div>
+                            <p class="qr-instructions">បើកកម្មវិធីរបស់ធនាគារ និងស្កេន QR Code ខាងលើដើម្បីទូទាត់</p>
+                        </div>
+                    </div>
+
+                    <!-- Delivery Info -->
+                    <div class="delivery-info">
+                        <div class="delivery-address">
+                            <strong>អាសយដ្ឋានដឹកជញ្ជូន:</strong><br>
+                            ផ្ទះលេខ 33, ផ្លូវលំ BT, ភូមិកន្ទោកជើង, សង្កាត់កន្ទោក, ខណ្ឌកំបូល, រាជធានីភ្នំពេញ
+                        </div>
+                        <a href="#" class="change-address">ប្ដូរអាសយដ្ឋាន</a>
+                    </div>
+
+                    <!-- Checkout Button -->
+                    <button class="checkout-btn" id="checkoutBtn" disabled>
+                        <ion-icon name="card-outline"></ion-icon>
+                        <span id="checkoutText">ទូទាត់ - $0.00</span>
+                    </button>
+
+                    <a href="index.html" class="continue-shopping">
+                        <ion-icon name="arrow-back-outline"></ion-icon>
+                        បន្តទិញបន្ថែម
+                    </a>
+                </div>
+            </div>
+
+            <!-- Order Status -->
+            <div class="order-status">
+                <div class="status-header">
+                    <h3>ស្ថានភាពការបញ្ជាទិញ</h3>
+                </div>
+                <div class="status-timeline">
+                    <div class="status-step">
+                        <div class="status-dot completed"></div>
+                        <div class="status-label">បានបញ្ជាទិញ</div>
+                    </div>
+                    <div class="status-step">
+                        <div class="status-dot active"></div>
+                        <div class="status-label active">កំពុងរៀបចំ</div>
+                    </div>
+                    <div class="status-step">
+                        <div class="status-dot" id="deliveryStep"></div>
+                        <div class="status-label" id="deliveryLabel">កំពុងដឹកជញ្ជូន</div>
+                    </div>
+                    <div class="status-step">
+                        <div class="status-dot" id="deliveredStep"></div>
+                        <div class="status-label" id="deliveredLabel">មកដល់គោលដៅ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-start">
+                <!-- First Part: Logo -->
+                <div class="col-md-3 text-center text-md-start mb-4 mb-md-0">
+                    <a href="index.html" class="footer-logo">
+                        <img src="asset/image/logo-red.png" alt="FoodPoint" class="img-fluid" style="max-height: 150px;">
+                    </a>
+                    <p class="mt-3 mb-0 text-light">ក្រុមហ៊ុនជាតិ មោទនភាពជាតិ</p>
+                </div>
+                
+                <!-- Second Part: Download App -->
+                <div class="col-md-3 text-center mb-4 mb-md-0">
+                    <div class="download-app-section">
+                        <h5 class="mb-3">ទាញយកកម្មវិធីរបស់យើង</h5>
+                        <div class="app-badges d-flex flex-column align-items-center gap-2">
+                            <a href="#" class="app-badge">
+                                <img src="asset/image/AppStore Download.png" alt="Download on App Store" class="img-fluid" style="height: 70px;">
+                            </a>
+                            <a href="#" class="app-badge">
+                                <img src="asset/image/Google Playstore Download.png" alt="Get it on Google Play" class="img-fluid" style="height: 70px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Third Part: Social Media -->
+                <div class="col-md-3 text-center mb-4 mb-md-0">
+                    <h5 style="font-size: 1.5rem" class="mb-3">តាមដានយើងខ្ញុំ</h5>
+                    <div class="social-icons d-flex justify-content-center flex-wrap">
+                        <a href="#" class="social-icon facebook mx-1 mb-2">
+                            <ion-icon name="logo-facebook"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon youtube mx-1 mb-2">
+                            <ion-icon name="logo-youtube"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon instagram mx-1 mb-2">
+                            <ion-icon name="logo-instagram"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon twitter mx-1 mb-2">
+                            <ion-icon name="logo-twitter"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon whatsapp mx-1 mb-2">
+                            <ion-icon name="logo-whatsapp"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Fourth Part: Fast Menu -->
+                <div class="col-md-3 text-center text-md-end">
+                    <h5 style="font-size: 1.5rem;" class="mb-3">មើលរហ័ស</h5>
+                    <ul class="list-unstyled footer-menu">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white text-decoration-none">
+                                <ion-icon name="home-outline" class="me-2"></ion-icon>
+                                ទំព័រដើម
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="career.html" class="text-white text-decoration-none">
+                                <ion-icon name="briefcase-outline" class="me-2"></ion-icon>
+                                ការងារ
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="contactus.html" class="text-white text-decoration-none">
+                                <ion-icon name="call-outline" class="me-2"></ion-icon>
+                                ទំនាក់ទំនង
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Border -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <hr class="border-light">
+                    <p class="text-center mb-0 small">© ២០២៥ រក្សាសិទ្ធិដាច់មុខដោយ FoodPoint Delivery</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- QR Code Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let selectedPaymentMethod = null;
+            let isProcessing = false;
+            let cartItems = JSON.parse(localStorage.getItem('foodpoint_cart')) || [];
+
+            // DOM Elements
+            const cartItemsContainer = document.getElementById('cartItemsContainer');
+            const checkoutBtn = document.getElementById('checkoutBtn');
+            const clearCartBtn = document.getElementById('clearCartBtn');
+            const paymentOptions = document.querySelectorAll('.payment-option');
+
+            // Initialize cart
+            initializeCart();
+
+            // Payment method selection
+            paymentOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remove active class from all options
+                    paymentOptions.forEach(opt => opt.classList.remove('active'));
+                    
+                    // Add active class to clicked option
+                    this.classList.add('active');
+                    
+                    // Store selected payment method
+                    selectedPaymentMethod = this.getAttribute('data-method');
+                    
+                    // Enable checkout button if cart has items
+                    if (cartItems.length > 0) {
+                        checkoutBtn.disabled = false;
+                    }
+                });
+            });
+
+            // Checkout process
+            checkoutBtn.addEventListener('click', function() {
+                if (!selectedPaymentMethod || isProcessing || cartItems.length === 0) return;
+
+                isProcessing = true;
+                
+                // Show processing state
+                const originalText = checkoutBtn.innerHTML;
+                checkoutBtn.innerHTML = '<ion-icon name="refresh-outline"></ion-icon> កំពុងដំណើរការ...';
+                checkoutBtn.disabled = true;
+
+                // Simulate payment processing
+                setTimeout(() => {
+                    // Update order status
+                    updateOrderStatus();
+                    
+                    // Show success notification (no icons)
+                    showNotification('ការដឹកជញ្ជូននិងទូទាត់បានជោគជ័យ');
+                    
+                    // Clear cart after successful payment
+                    clearCart();
+                    
+                    // Reset cart count to 0
+                    resetCartCount();
+                    
+                    // Reset button after delay
+                    setTimeout(() => {
+                        checkoutBtn.innerHTML = originalText;
+                        checkoutBtn.disabled = true;
+                        isProcessing = false;
+                        selectedPaymentMethod = null;
+                        
+                        // Remove active class from payment options
+                        paymentOptions.forEach(opt => opt.classList.remove('active'));
+                    }, 3000);
+                    
+                }, 2000);
+            });
+
+            // Clear cart
+            clearCartBtn.addEventListener('click', function() {
+                clearCart();
+                resetCartCount();
+            });
+
+            function initializeCart() {
+                displayCartItems();
+                updateCartTotal();
+                updateCartCount();
+                
+                // Disable checkout if cart is empty
+                if (cartItems.length === 0) {
+                    checkoutBtn.disabled = true;
+                }
+            }
+
+            function displayCartItems() {
+                if (cartItems.length === 0) {
+                    cartItemsContainer.innerHTML = `
+                        <div class="empty-cart">
+                            <div class="empty-cart-icon">
+                                <ion-icon name="cart-outline"></ion-icon>
+                            </div>
+                            <h2>រទេះទទេ</h2>
+                            <p>មិនទាន់មានម្ហូបនៅក្នុងរទេះទេ</p>
+                            <a href="index.html" class="btn btn-start">
+                                <ion-icon name="arrow-back-outline"></ion-icon>
+                                ទៅទិញម្ហូប
+                            </a>
+                        </div>
+                    `;
+                    return;
+                }
+                
+                cartItemsContainer.innerHTML = cartItems.map(item => `
+                    <div class="cart-item" data-id="${item.id}">
+                        <img src="${item.image}" alt="${item.name}" class="item-image" onerror="this.src='asset/image/food-placeholder.jpg'">
+                        <div class="item-details">
+                            <h3 class="item-name">${item.name}</h3>
+                            <div class="item-restaurant">
+                                <ion-icon name="restaurant-outline"></ion-icon>
+                                ${item.restaurant}
+                            </div>
+                            <div class="item-price">$${item.price.toFixed(2)}</div>
+                        </div>
+                        <div class="item-controls">
+                            <div class="quantity-controls">
+                                <button class="quantity-btn minus">-</button>
+                                <span class="quantity">${item.quantity}</span>
+                                <button class="quantity-btn plus">+</button>
+                            </div>
+                            <button class="remove-item">
+                                <ion-icon name="close-outline"></ion-icon>
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+
+                // Add event listeners to dynamic elements
+                addCartEventListeners();
+            }
+
+            function addCartEventListeners() {
+                // Quantity buttons
+                document.querySelectorAll('.quantity-btn.minus').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const cartItem = this.closest('.cart-item');
+                        const itemId = cartItem.getAttribute('data-id');
+                        const quantityElement = cartItem.querySelector('.quantity');
+                        let quantity = parseInt(quantityElement.textContent);
+                        
+                        if (quantity > 1) {
+                            quantity--;
+                            updateCartItemQuantity(itemId, quantity);
+                            quantityElement.textContent = quantity;
+                            updateCartTotal();
+                        }
+                    });
+                });
+
+                document.querySelectorAll('.quantity-btn.plus').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const cartItem = this.closest('.cart-item');
+                        const itemId = cartItem.getAttribute('data-id');
+                        const quantityElement = cartItem.querySelector('.quantity');
+                        let quantity = parseInt(quantityElement.textContent);
+                        
+                        quantity++;
+                        updateCartItemQuantity(itemId, quantity);
+                        quantityElement.textContent = quantity;
+                        updateCartTotal();
+                    });
+                });
+
+                // Remove buttons
+                document.querySelectorAll('.remove-item').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const cartItem = this.closest('.cart-item');
+                        const itemId = cartItem.getAttribute('data-id');
+                        removeCartItem(itemId);
+                        cartItem.remove();
+                        updateCartTotal();
+                        updateCartCount();
+                        
+                        if (cartItems.length === 0) {
+                            displayCartItems();
+                            checkoutBtn.disabled = true;
+                        }
+                    });
+                });
+            }
+
+            function updateCartItemQuantity(itemId, newQuantity) {
+                const itemIndex = cartItems.findIndex(item => item.id == itemId);
+                if (itemIndex !== -1) {
+                    cartItems[itemIndex].quantity = newQuantity;
+                    localStorage.setItem('foodpoint_cart', JSON.stringify(cartItems));
+                    updateCartCount();
+                }
+            }
+
+            function removeCartItem(itemId) {
+                cartItems = cartItems.filter(item => item.id != itemId);
+                localStorage.setItem('foodpoint_cart', JSON.stringify(cartItems));
+                updateCartCount();
+            }
+
+            function clearCart() {
+                cartItems = [];
+                localStorage.setItem('foodpoint_cart', JSON.stringify(cartItems));
+                displayCartItems();
+                updateCartTotal();
+                updateCartCount();
+                checkoutBtn.disabled = true;
+                
+                // Remove active class from payment options
+                paymentOptions.forEach(opt => opt.classList.remove('active'));
+                selectedPaymentMethod = null;
+            }
+
+            function updateCartTotal() {
+                let subtotal = 0;
+                
+                cartItems.forEach(item => {
+                    subtotal += item.price * item.quantity;
+                });
+                
+                const deliveryFee = 1.50;
+                const tax = subtotal * 0.03; // 3% tax
+                const total = subtotal + deliveryFee + tax;
+
+                // Update display
+                document.getElementById('subtotalValue').textContent = `$${subtotal.toFixed(2)}`;
+                document.getElementById('taxValue').textContent = `$${tax.toFixed(2)}`;
+                document.getElementById('totalValue').textContent = `$${total.toFixed(2)}`;
+                document.getElementById('checkoutText').textContent = `ទូទាត់ - $${total.toFixed(2)}`;
+            }
+
+            function updateCartCount() {
+                const itemCount = cartItems.reduce((total, item) => total + item.quantity, 0);
+                const cartCount = document.querySelector('.cart-count');
+                const cartLink = document.querySelector('.cart-link');
+                
+                cartCount.textContent = itemCount;
+                
+                if (itemCount === 0) {
+                    cartLink.classList.remove('has-items');
+                } else {
+                    cartLink.classList.add('has-items');
+                }
+            }
+
+            function resetCartCount() {
+                const cartCount = document.querySelector('.cart-count');
+                const cartLink = document.querySelector('.cart-link');
+                
+                cartCount.textContent = '0';
+                cartLink.classList.remove('has-items');
+            }
+
+            function updateOrderStatus() {
+                const deliveryStep = document.getElementById('deliveryStep');
+                const deliveredStep = document.getElementById('deliveredStep');
+                const deliveryLabel = document.getElementById('deliveryLabel');
+                const deliveredLabel = document.getElementById('deliveredLabel');
+
+                // Mark delivery step as active
+                deliveryStep.classList.add('active');
+                deliveryLabel.classList.add('active');
+
+                // Simulate delivery process
+                setTimeout(() => {
+                    // Mark delivered step as completed
+                    deliveredStep.classList.add('completed');
+                    deliveredLabel.classList.add('active');
+                }, 3000);
+            }
+
+            function showNotification(message) {
+                // Remove existing notifications
+                const existingNotifications = document.querySelectorAll('.notification');
+                existingNotifications.forEach(notification => notification.remove());
+
+                // Create notification (no icons)
+                const notification = document.createElement('div');
+                notification.className = 'notification success';
+                notification.textContent = message;
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 80px;
+                    right: 20px;
+                    background: var(--success);
+                    color: white;
+                    padding: 12px 18px;
+                    border-radius: 8px;
+                    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+                    z-index: 9999;
+                    animation: slideIn 0.3s ease;
+                    font-size: 1rem;
+                    font-family: font-family: 'Suwannaphum', 'Kantumruy Pro', sans-serif;
+                `;
+                document.body.appendChild(notification);
+
+                // Auto remove after 5 seconds
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.parentNode.removeChild(notification);
+                    }
+                }, 5000);
+            }
+
+            // Delivery timer
+            function startDeliveryTimer() {
+                const timerDisplay = document.querySelector('.timer-display');
+                let minutes = 25;
+                let seconds = 0;
+                
+                const timer = setInterval(() => {
+                    if (seconds === 0) {
+                        if (minutes === 0) {
+                            clearInterval(timer);
+                            timerDisplay.textContent = '00:00';
+                            return;
+                        }
+                        minutes--;
+                        seconds = 59;
+                    } else {
+                        seconds--;
+                    }
+                    
+                    timerDisplay.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                }, 1000);
+            }
+            
+            // Initialize timer
+            startDeliveryTimer();
+        });
+    </script>
+</body>
+</html>

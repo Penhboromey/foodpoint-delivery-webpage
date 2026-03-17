@@ -1,0 +1,2497 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&family=Suwannaphum:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="asset/style.css">
+    
+    <title>FoodPoint Delivery</title>
+    <link rel="icon" href="asset/image/logo-icon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-red">
+        <div class="container-fluid">
+            <!-- Logo on Left -->
+            <a class="navbar-brand" href="index.html">
+                <img src="asset/image/landscape-logo.png" alt="FoodPoint">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- All Menus on Right -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <!-- Main Navigation -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <ion-icon name="home-outline"></ion-icon>
+                            ទំព័រដើម
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="career.html">
+                            <ion-icon name="briefcase-outline"></ion-icon>
+                            ការងារ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactus.html">
+                            <ion-icon name="call-outline"></ion-icon>
+                            ទំនាក់ទំនង
+                        </a>
+                    </li>
+
+                    <!-- Cart with Separator -->
+                    <li class="nav-item">
+                        <a class="nav-link cart-link has-items" href="cart.html">
+                            <ion-icon name="cart-outline"></ion-icon>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                    
+                    <!-- Login -->
+                    <li class="nav-item">
+                        <a class="nav-link login-link" href="login.html">
+                            <ion-icon name="log-in-outline"></ion-icon>
+                            គណនី
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Carousel - No Titles -->
+        <section class="hero-section">
+            <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="asset/image/Slide1.png" class="d-block w-100" alt="Slide 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="asset/image/Slide2.png" class="d-block w-100" alt="Slide 2">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Food Sections -->
+        <div class="container mt-4">
+            <!-- Popular Food Section -->
+            <section class="food-section mb-4">
+                <h2 class="section-title text-center mb-4">ម្ហូប និងភេសជ្ជៈដែលពេញនិយម</h2>
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 1.jpg" class="card-img-top" alt="Popular 1">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ជ្រក់ជើងទា</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ពូឈីវ មីងឆយ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ទួលទំពូង</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$20.00</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ជ្រក់ជើងទា" 
+                                            data-price="20.00"
+                                            data-image="asset/image/Popular 1.jpg"
+                                            data-restaurant="ពូឈីវ មីងឆយ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 2.png" class="card-img-top" alt="Popular 2">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ស្ពាកាទីរសជាតិឆាក្ដៅ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Pasta Corner
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ទួលគោក</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$6.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ស្ពាកាទីរសជាតិឆាក្ដៅ" 
+                                            data-price="6.99"
+                                            data-image="asset/image/Popular 2.png"
+                                            data-restaurant="Pasta Corner">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 3.jpg" class="card-img-top" alt="Popular 3">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">គុយទាវប្រហិតសាច់គោ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    កុងឆាយ​គុយទាវផ្សារថ្មី
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារថ្មី</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>35-50 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$4.89</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="គុយទាវប្រហិតសាច់គោ" 
+                                            data-price="4.89"
+                                            data-image="asset/image/Popular 3.jpg"
+                                            data-restaurant="កុងឆាយ​គុយទាវផ្សារថ្មី">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 4.jpg" class="card-img-top" alt="Popular 4">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">កាហ្វេម៉ាតឆា</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Coffee Corner
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>វត្តបទុម</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>35-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="កាហ្វេល្ពៅ" 
+                                            data-price="2.55"
+                                            data-image="asset/image/Popular 4.jpg"
+                                            data-restaurant="Coffee Corner">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 5.jpg" class="card-img-top" alt="Popular 5">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ស៊ុបគោខ្មែរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    តាម៉ាប់ស៊ុប ១៦៨
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ជ្រោយចង្វា</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>40-60 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$8.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ស៊ុបគោខ្មែរ" 
+                                            data-price="8.50"
+                                            data-image="asset/image/Popular 5.jpg"
+                                            data-restaurant="តាម៉ាប់ស៊ុប ១៦៨">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 6.jpg" class="card-img-top" alt="Popular 6">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">សម្លតុងយ៉ាំបង្កង</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន រំដួល
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ពោធិ៍ចិនតុង</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$6.10</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="សម្លតុងយ៉ាំបង្កង" 
+                                            data-price="6.10"
+                                            data-image="asset/image/Popular 6.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន រំដួល">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 7.jpg" class="card-img-top" alt="Popular 7">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បាយមាន់សាំងហ្គាពួរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ហាង ឆួឆា
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>AEON Sen Sok</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.90</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បាយមាន់សាំងហ្គាពួរ" 
+                                            data-price="2.90"
+                                            data-image="asset/image/Popular 7.jpg"
+                                            data-restaurant="ហាង ឆួឆា">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 8.jpg" class="card-img-top" alt="Popular 8">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">Snowy Macha</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Tulip D.
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>Chip Mong 271</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$9.25</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="Snowy Macha" 
+                                            data-price="9.25"
+                                            data-image="asset/image/Popular 8.jpg"
+                                            data-restaurant="Tulip D.">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 9 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 9.webp" class="card-img-top" alt="Popular 9">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បាយក្ដាំងទឹកដោះគោ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ផ្ទះបាយធារ៉ា
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>កំបូល</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បាយក្ដាំងទឹកដោះគោ" 
+                                            data-price="2.50"
+                                            data-image="asset/image/Popular 9.webp"
+                                            data-restaurant="ផ្ទះបាយធារ៉ា">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 10 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 10.jpg" class="card-img-top" alt="Nom Banh Chok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">លតឆាពងទា</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ពូចិនមីឆា
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>សាលាវ៉ាន់ដា</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$0.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="លតឆាពងទា" 
+                                            data-price="0.99"
+                                            data-image="asset/image/Popular 10.jpg"
+                                            data-restaurant="ពូចិនមីឆា">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 11 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 11.jpg" class="card-img-top" alt="Popular 11">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ប្រហិតឆឹងទឹកសៀងពិសេស</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ប្រហិតឆឹងសៀមរាប
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>សន្ធរម៉ុក</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$5.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ប្រហិតឆឹងទឹកសៀងពិសេស" 
+                                            data-price="5.99"
+                                            data-image="asset/image/Popular 11.jpg"
+                                            data-restaurant="ប្រហិតឆឹងសៀមរាប">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 12 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/Popular 12.jpg" class="card-img-top" alt="Popular 12">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">តូបពូគី</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Crazy Tukbokki
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារជម្ពូវ័ន</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$3.49</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="តូបពូគី" 
+                                            data-price="3.49"
+                                            data-image="asset/image/Popular 12.jpg"
+                                            data-restaurant="Crazy Tukbokki">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Khmer Food Section -->
+            <section class="food-section mb-4">
+                <h2 class="section-title text-center mb-4">ម្ហូបអាហារខ្មែរ</h2>
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/1-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ដំណាប់ឆ្នាំងស្ពាន់</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    សារ៉ុង ស្នាដៃអ្នកបាត់ដំបង
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>អូរបែកក្អម</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$5.10</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ដំណាប់ឆ្នាំងស្ពាន់" 
+                                            data-price="5.10"
+                                            data-image="asset/image/1-KhmerFood.jpg"
+                                            data-restaurant="សារ៉ុង ស្នាដៃអ្នកបាត់ដំបង">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/2-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បុកកន្ទុយហេះ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ម៉ាក់អូរសិន
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារសាមគ្គី</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$4.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បុកកន្ទុយហេះ" 
+                                            data-price="4.50"
+                                            data-image="asset/image/2-KhmerFood.jpg"
+                                            data-restaurant="ម៉ាក់អូរសិន">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/3-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">អាម៉ុកត្រី</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន មរតក
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារថ្មី</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$6.10</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="អាម៉ុកត្រី" 
+                                            data-price="6.10"
+                                            data-image="asset/image/3-KhmerFood.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន មរតក">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/4-KhmerFood.webp" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">នំបញ្ចុកសម្លខ្មែរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន បាយ័ន
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>កំបូល</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$4.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="នំបញ្ចុកសម្លខ្មែរ" 
+                                            data-price="4.50"
+                                            data-image="asset/image/4-KhmerFood.webp"
+                                            data-restaurant="ភោជនីយដ្ឋាន បាយ័ន">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/5-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ឡុកឡាក់សាច់គោ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន ស្រូវ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារដីហ៊ុយ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-20 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$4.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ឡុកឡាក់សាច់គោ" 
+                                            data-price="4.99"
+                                            data-image="asset/image/5-KhmerFood.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន ស្រូវ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/6-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ខសាច់ជ្រូកបែបខ្មែរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ផ្ទះបាយ មាតុភូមិ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>អូឡាំព្យា</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.85</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ខសាច់ជ្រូកបែបខ្មែរ" 
+                                            data-price="2.85"
+                                            data-image="asset/image/6-KhmerFood.jpg"
+                                            data-restaurant="ផ្ទះបាយ មាតុភូមិ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/8-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ស្វាយត្រាំអំបិលបង្គា</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ម្ជូរវត្តភ្នំ ១៦៨
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារដីហ៊ុយ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-15 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.10</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ស្វាយត្រាំអំបិលបង្គា" 
+                                            data-price="2.10"
+                                            data-image="asset/image/8-KhmerFood.jpg"
+                                            data-restaurant="ម្ជូរវត្តភ្នំ ១៦៨">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/7-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">នំក្រូចខ្មែរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    បង្អែមខ្មែរ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ចោមចៅ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$1.85</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="នំក្រូចខ្មែរ" 
+                                            data-price="1.85"
+                                            data-image="asset/image/7-KhmerFood.jpg"
+                                            data-restaurant="បង្អែមខ្មែរ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 9 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/9-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">នំកងខ្មែរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    បង្អែមខ្មែរ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ចោមចៅ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.00</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="នំកងខ្មែរ" 
+                                            data-price="2.00"
+                                            data-image="asset/image/9-KhmerFood.jpg"
+                                            data-restaurant="បង្អែមខ្មែរ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 10 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/10-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ស៊ុបចាណាង</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ផ្ទះចាណាង
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>កម្ពុជាក្រោម</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ស៊ុបចាណាង" 
+                                            data-price="2.50"
+                                            data-image="asset/image/10-KhmerFood.jpg"
+                                            data-restaurant="ផ្ទះចាណាង">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 11 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/11-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ប្រហុកអាំងជ្រុញ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន មាតុភូមិ 
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារហេងលី</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$3.45</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ប្រហុកអាំងជ្រុញ" 
+                                            data-price="3.45"
+                                            data-image="asset/image/11-KhmerFood.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន មាតុភូមិ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 12 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/12-KhmerFood.jpg" class="card-img-top" alt="Amok">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ទឹកដូងស្រស់ធម្មជាតិ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    វណ្ណារី លក់ទឹកដូង
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>កោះនរា</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.20</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ទឹកដូងស្រស់ធម្មជាតិ" 
+                                            data-price="2.20"
+                                            data-image="asset/image/12-KhmerFood.jpg"
+                                            data-restaurant="វណ្ណារី លក់ទឹកដូង">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Promotion Food Section -->
+            <section class="food-section mb-4">
+                <h2 class="section-title text-center mb-4">ម្ហូបអាហារ និងភេសជ្ជៈប្រម៉ូសិនប្រចាំខែ</h2>
+                <div class="row g-4">                    
+                    <!-- Card 9 - 30% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-10">10% OFF</div>
+                            <img src="asset/image/1-Promotion.webp" class="card-img-top" alt="ហាកាវបង្គា">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ហាកាវបង្គា</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភូមិគ្រឹះគាវ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ទឹកល្អក់</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-20 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$5.40</span>
+                                        <span class="original-price text-muted">$5.99</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ហាកាវបង្គា" 
+                                            data-price="5.40"
+                                            data-image="asset/image/1-Promotion.webp"
+                                            data-restaurant="ភូមិគ្រឹះគាវ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 10 - 15% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-15">15% OFF</div>
+                            <img src="asset/image/2-Promotion.jpg" class="card-img-top" alt="បាយស្រូបសាច់ជ្រូកពងទាខ">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បាយស្រូបសាច់ជ្រូកពងទាខ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Bai Je Vy
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>វត្តនិរោធ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-15 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$1.28</span>
+                                        <span class="original-price text-muted">$1.50</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បាយស្រូបសាច់ជ្រូកពងទាខ" 
+                                            data-price="1.28"
+                                            data-image="asset/image/2-Promotion.jpg"
+                                            data-restaurant="Bai Je Vy">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 11 - 25% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-25">25% OFF</div>
+                            <img src="asset/image/3-Promotion.jpg" class="card-img-top" alt="បាយឆាយ៉ាងចូវ">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បាយឆាយ៉ាងចូវ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន វីហ្គ្រេន
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>មនោរម្យ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$3.60</span>
+                                        <span class="original-price text-muted">$4.80</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បាយឆាយ៉ាងចូវ" 
+                                            data-price="3.60"
+                                            data-image="asset/image/3-Promotion.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន វីហ្គ្រេន">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 12 - 40% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-25">25% OFF</div>
+                            <img src="asset/image/4-Promotion.jpg" class="card-img-top" alt="មីដុតស្តេកសាច់គោអូស្ត្រាលី">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">មីដុតស្តេកសាច់គោអូស្ត្រាលី</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ហាង មីដុត
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ក្រោយសាលាស៊ីតិក</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$4.88</span>
+                                        <span class="original-price text-muted">$6.50</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="មីដុតស្តេកសាច់គោអូស្ត្រាលី" 
+                                            data-price="4.88"
+                                            data-image="asset/image/4-Promotion.jpg"
+                                            data-restaurant="ហាង មីដុត">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 13 - Free Delivery -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge free-delivery">FREE DELIVERY</div>
+                            <img src="asset/image/5-Promotion.jpg" class="card-img-top" alt="បង្អែមលតស្វិត">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បង្អែមលតស្វិត</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    កល្យាណ បង្អែមខ្មែរ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ចំការដូង</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$1.85</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បង្អែមលតស្វិត" 
+                                            data-price="1.85"
+                                            data-image="asset/image/5-Promotion.jpg"
+                                            data-restaurant="កល្យាណ បង្អែមខ្មែរ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 14 - 35% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-10">10% OFF</div>
+                            <img src="asset/image/6-Promotion.jpg" class="card-img-top" alt="លៀសហាលអំពិលទុំ">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">លៀសហាលអំពិលទុំ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ពូណាង លៀសហាលកំពង់ចាម
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ស្ទឹងមានជ័យ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>5-15 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$1.13</span>
+                                        <span class="original-price text-muted">$1.25</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="លៀសហាលអំពិលទុំ" 
+                                            data-price="1.13"
+                                            data-image="asset/image/6-Promotion.jpg"
+                                            data-restaurant="ពូណាង លៀសហាលកំពង់ចាម">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 15 - 20% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-35">35% OFF</div>
+                            <img src="asset/image/7-Promotion.webp" class="card-img-top" alt="ជ្រូកកណ្ដុរអាំង">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ជ្រូកកណ្ដុរអាំង</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ស្រីធំច្បារអំពៅ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ច្បារអំពៅ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>35-50 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$13.33</span>
+                                        <span class="original-price text-muted">$20.50</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ជ្រូកកណ្ដុរអាំង" 
+                                            data-price="13.33"
+                                            data-image="asset/image/7-Promotion.webp"
+                                            data-restaurant="ស្រីធំច្បារអំពៅ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 16 - 45% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-15">15% OFF</div>
+                            <img src="asset/image/8-Promotion.jpg" class="card-img-top" alt="Snowy Macha">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ប្រហិតស្ងោរ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ប្រហិតអ៊ីវិមាន ឯករាជ្យ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>វិមានឯករាជ្យ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-40 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$3.75</span>
+                                        <span class="original-price text-muted">$5.00</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="្រហិតស្ងោរ" 
+                                            data-price="3.75"
+                                            data-image="asset/image/8-Promotion.jpg"
+                                            data-restaurant="ប្រហិតអ៊ីវិមាន ឯករាជ្យ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 17 - 15% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-15">15% OFF</div>
+                            <img src="asset/image/9-Promotion.jpg" class="card-img-top" alt="JaJangMyeon Noodle">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">JaJangMyeon Noodle</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Dori Dori
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>AEON MEAN CHEY</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$3.11</span>
+                                        <span class="original-price text-muted">$3.65</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="JaJangMyeon Noodle" 
+                                            data-price="3.11"
+                                            data-image="asset/image/9-Promotion.jpg"
+                                            data-restaurant="Dori Dori">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 18 - 60% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-50">50% OFF</div>
+                            <img src="asset/image/10-Promotion.webp" class="card-img-top" alt="សាឡាត់សុខភាព">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">សាឡាត់សុខភាព</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Office Cuisine
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>សាលាបឋមទួលពង្រ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$1.00</span>
+                                        <span class="original-price text-muted">$2.00</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="សាឡាត់សុខភាព" 
+                                            data-price="1.00"
+                                            data-image="asset/image/10-Promotion.webp"
+                                            data-restaurant="Office Cuisine">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 19 - 25% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge discount-25">25% OFF</div>
+                            <img src="asset/image/11-Promotion.jpg" class="card-img-top" alt="Ice Latte">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">Ice Latte</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    វិស្សមកាលកាហ្វេ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារដើមថ្កូវ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-15 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$3.00</span>
+                                        <span class="original-price text-muted">$4.00</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="Ice Latte" 
+                                            data-price="3.00"
+                                            data-image="asset/image/11-Promotion.jpg"
+                                            data-restaurant="វិស្សមកាលកាហ្វេ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 20 - 30% Discount -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <div class="promotion-badge free-delivery">FREE DELIVERY</div>
+                            <img src="asset/image/12-Promotion.jpg" class="card-img-top" alt="Mixue Ice Cream">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">Mixue Ice Cream</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Mixue Ice Cream
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារជម្ពូវ័ន</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="price text-red">$1.25</span>
+                                    </div>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="Mixue Ice Cream" 
+                                            data-price="1.25"
+                                            data-image="asset/image/12-Promotion.jpg"
+                                            data-restaurant="Mixue Ice Cream">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- New Food Section -->
+            <section class="food-section mb-4">
+                <h2 class="section-title text-center mb-4">ម្ហូបអាហារថ្មីៗ</h2>
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/1-New.jpg" class="card-img-top" alt="1-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បាយមាន់ហៃណាន់</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន បាយ័ន
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>កំបូល</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បាយមាន់ហៃណាន់" 
+                                            data-price="2.99"
+                                            data-image="asset/image/1-New.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន បាយ័ន">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/2-New.jpg" class="card-img-top" alt="2-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បង្គាត្រាំទឹកត្រីបុក</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Mommy Seafood
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ភ្នំពេញថ្មី</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$7.80</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បង្គាត្រាំទឹកត្រីបុក" 
+                                            data-price="7.80"
+                                            data-image="asset/image/2-New.jpg"
+                                            data-restaurant="Mommy Seafood">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/3-New.webp" class="card-img-top" alt="3-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បឹកអាំងខេត្តកំពត</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    សំណាងល្អ គ្រឿងសមុទ្រ
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ចំការមន</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បឹកអាំងខេត្តកំពត" 
+                                            data-price="2.50"
+                                            data-image="asset/image/3-New.webp"
+                                            data-restaurant="សំណាងល្អ គ្រឿងសមុទ្រ">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/4-New.jpg" class="card-img-top" alt="4-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">នំក្រេបរសជាតិស្រ្តប៊ីរី</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    1990 Cake & Bakery
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារទឹកថ្លា</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$3.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="នំក្រេបរសជាតិស្រ្តប៊ីរី" 
+                                            data-price="3.50"
+                                            data-image="asset/image/4-New.jpg"
+                                            data-restaurant="1990 Cake & Bakery">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/5-New.jpg" class="card-img-top" alt="5-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ប៉ាវហ៊ឺទាំងបួនរសជាតិ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Mommy Seafood
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ភ្នំពេញថ្មី</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ប៉ាវហ៊ឺទាំងបួនរសជាតិ" 
+                                            data-price="2.99"
+                                            data-image="asset/image/5-New.jpg"
+                                            data-restaurant="Mommy Seafood">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/6-New.jpg" class="card-img-top" alt="6-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">មីហិរ ៧ កម្រិត</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    មីហិរ Seoul ៧​ កម្រិត
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>វេងស្រេង</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.40</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="មីហិរ ៧ កម្រិត" 
+                                            data-price="2.40"
+                                            data-image="asset/image/6-New.jpg"
+                                            data-restaurant="មីហិរ Seoul ៧​ កម្រិត">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/7-New.png" class="card-img-top" alt="7-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ភីហ្សារសជាតិគ្រឿងសមុទ្រ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Pasta Corner
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ស្ទឹងមានជ័យ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$8.70</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ភីហ្សារសជាតិគ្រឿងសមុទ្រ" 
+                                            data-price="8.70"
+                                            data-image="asset/image/7-New.png"
+                                            data-restaurant="Pasta Corner">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/8-New.jpg" class="card-img-top" alt="8-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">គ្រឿងសមុទ្រក្រឡុក</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ជួបឃ្លាន
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ឫស្សីកែរ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>30-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$9.20</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="គ្រឿងសមុទ្រក្រឡុក" 
+                                            data-price="9.20"
+                                            data-image="asset/image/8-New.jpg"
+                                            data-restaurant="ជួបឃ្លាន">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 9 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/9-New.jpg" class="card-img-top" alt="9-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">Tiramisu Cake</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    The Moon Cake
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ជ្រោយចង្វា</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-30 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$6.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="Tiramisu Cake" 
+                                            data-price="6.99"
+                                            data-image="asset/image/9-New.jpg"
+                                            data-restaurant="The Moon Cake">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 10 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/10-New.jpg" class="card-img-top" alt="10-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ងាវឆាអំពិលទុំ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ភោជនីយដ្ឋាន ផ្កាចន្ទន៍
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារសាមផាន់</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$3.15</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ងាវឆាអំពិលទុំ" 
+                                            data-price="3.15"
+                                            data-image="asset/image/10-New.jpg"
+                                            data-restaurant="ភោជនីយដ្ឋាន ផ្កាចន្ទន៍">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 11 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/11-New.jpg" class="card-img-top" alt="11-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បបរគ្រឿង ៥ រសជាតិ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    បបរមាន់ស្រែ បិន បិន
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ផ្សារដើមគរ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>25-45 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បបរគ្រឿង ៥ រសជាតិ" 
+                                            data-price="2.99"
+                                            data-image="asset/image/11-New.jpg"
+                                            data-restaurant="បបរមាន់ស្រែ បិន បិន">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 12 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/12-New.png" class="card-img-top" alt="12-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">សាច់គោអាំងទឹកប្រហុក</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    សាច់គោអាំងទឹកប្រហុក ឧត្តមបូទី
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>មហាស្រពកោះពេជ្រ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>45-50 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$5.00</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="សាច់គោអាំងទឹកប្រហុក" 
+                                            data-price="5.00"
+                                            data-image="asset/image/12-New.png"
+                                            data-restaurant="សាច់គោអាំងទឹកប្រហុក ឧត្តមបូទី">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 13 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/13-New.jpg" class="card-img-top" alt="13-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ទាខ្វៃ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Little Ducking
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>វិមានឯករាជ្យ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$8.89</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ទាខ្វៃ" 
+                                            data-price="8.89"
+                                            data-image="asset/image/13-New.jpg"
+                                            data-restaurant="Little Ducking">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 14 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/14-New.jpg" class="card-img-top" alt="14-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">បាញ់ឆែវ</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    អាហារដ្ឋានភូមីអ្នកសៀមរាប
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>បុរីប៉េងហួតបឹងស្នោរ</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>15-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$2.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="បាញ់ឆែវ" 
+                                            data-price="2.50"
+                                            data-image="asset/image/14-New.jpg"
+                                            data-restaurant="អាហារដ្ឋានភូមីអ្នកសៀមរាប">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 15 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/15-New.jpg" class="card-img-top" alt="15-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">សាច់គោធអាំងចង្កាក់</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    ហាង យ៉ាំមីយ៉ាំមី
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>សន្ធរម៉ុក</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>20-35 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$4.99</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="សាច់គោធអាំងចង្កាក់" 
+                                            data-price="4.99"
+                                            data-image="asset/image/15-New.jpg"
+                                            data-restaurant="ហាង យ៉ាំមីយ៉ាំមី">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 16 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 shadow food-card">
+                            <img src="asset/image/16-New.jpg" class="card-img-top" alt="16-New">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-red">ភ្លៅមាន់បំពង</h5>
+                                <p class="card-text flex-grow-1">
+                                    <ion-icon name="storefront-sharp"></ion-icon>
+                                    Carl Jr.
+                                </p>
+                                <div class="delivery-info">
+                                    <div class="delivery-location">
+                                        <ion-icon name="location-sharp"></ion-icon>
+                                        <span>ឈូកវ៉ា ២</span>
+                                    </div>
+                                    <div class="delivery-time">
+                                        <ion-icon name="bicycle-sharp"></ion-icon>
+                                        <span>10-25 នាទី</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price text-red">$3.50</span>
+                                    <button class="btn btn-danger add-to-cart" 
+                                            data-food="ភ្លៅមាន់បំពង" 
+                                            data-price="3.50"
+                                            data-image="asset/image/16-New.jpg"
+                                            data-restaurant="Carl Jr.">
+                                        <ion-icon name="cart-sharp"></ion-icon>
+                                        បញ្ជាទិញ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Merchant Partners Section -->
+            <section class="merchant-section mb-4">
+                <h2 class="section-title text-center mb-4">ដៃគូសហការរបស់យើង</h2>
+                <div id="merchantCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-4 justify-content-center">
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/បាយស្លឹកចេក.webp" alt="បាយស្លឹកចេក" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/សុខមុំ.webp" alt="សុខមុំ" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/ភោជនីយដ្ឋានបាយ័ន.jpg" alt="ភោជនីយដ្ឋានបាយ័ន" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/តែ ៨១.webp" alt="តែ ៨១" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/ញ៉ាំឆ្ងាញ់.jpg" alt="ញ៉ាំឆ្ងាញ់" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/An Cha.webp" alt="An Cha" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Arabica.webp" alt="Arabica" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Belly Burger.jpg" alt="Belly Burger" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Big Apple.png" alt="Big Apple" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Bon Chon.jpg" alt="Bon Chon" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Boost Juice.jpg" alt="Boost Juice" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Brown.jpg" alt="Brown" class="merchant-logo">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-4 justify-content-center">
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Burger King.webp" alt="Burger King" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Tea Live.jpg" alt="Tea Live" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Carl's Jr..jpg" alt="Carl's Jr." class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Chat time.png" alt="Chat Time" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Coffee Corner Logo.webp" alt="Coffee Corner" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Cup Bop.jpg" alt="Cup Bop" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/GeGe kitchen.jpg" alt="GeGe Kitchen" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Dominos-Pizza.jpg" alt="Dominos Pizza" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Gong Cha.png" alt="Gong Cha" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Hell Corner.jpg" alt="Hell Corner" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/JinTong ស៊ុប_សាច់គោ.jpg" alt="JinTong" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Kalyan.jpg" alt="Kalyan" class="merchant-logo">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-item">
+                            <div class="row g-4 justify-content-center">
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Kimmo.jpg" alt="Kimmo" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Temple Coffee.webp" alt="Temple Coffee and Bakery" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/KOI The.jpg" alt="KOI The" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/KungFu Kitchen.jpg" alt="KungFu Kitchen" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Lucky Burger.jpg" alt="Lucky Burger" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Machi Machi.webp" alt="Machi Machi" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Master Suki Soup.jpg" alt="Master Suki Soup" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Mommy Seafood.jpg" alt="Mommy Seafood" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Papa Johns Logo.jpg" alt="Papa Johns" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Pasta Corner.jpg" alt="Pasta Corner" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Pepper Lunch.jpg" alt="Pepper Lunch" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Pizza Hut.webp" alt="Pizza Hut" class="merchant-logo">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="carousel-item">
+                            <div class="row g-4 justify-content-center">
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/យាយដា.jpg" alt="យាយដា" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/២១ Bakery.webp" alt="២១ Bakery" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/កាហ្វេអ៊ីលីនទីន.jpg" alt="កាហ្វេអ៊ីលីនទីន" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Yellow Cab Pizza.webp" alt="Yellow Cab Pizza" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Tube Coffee.jpg" alt="Tube Coffee" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Tous Les Jours.png" alt="Tous Les Jours" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Tonkotsu Kazan Ramen Cambodia.jpg" alt="Tonkotsu Kazan Ramen" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/To To by Chi Chi.jpg" alt="TOTO by ChiChi" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Texas Chicken.webp" alt="Texas Chicken" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Starbucks.png" alt="Starbucks" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Snow Yogurt.jpg" alt="Snow Yogurt" class="merchant-logo">
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                                    <div class="merchant-logo-container text-center">
+                                        <img src="asset/image/Merchant Member/Potato Corner.png" alt="Potato Corner" class="merchant-logo">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#merchantCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#merchantCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Where We Serve Section -->
+            <section class="serve-section mb-4">
+                <div class="container">
+                    <h2 class="section-title text-center mb-4">ទីតាំងដែលយើងផ្តល់សេវា</h2>
+                    <div class="row g-4">
+                        <!-- Province 1 -->
+                        <div class="col-6 col-md-3 col-lg-3">
+                            <div class="location-card text-center">
+                                <h6 class="location-name mt-2">ភ្នំពេញ</h6>
+                                <img src="asset/image/Serve/Phnom Penh.jpeg" alt="Phnom Penh">
+                            </div>
+                        </div>
+                        <!-- Province 2 -->
+                        <div class="col-6 col-md-3 col-lg-3">
+                            <div class="location-card text-center">
+                                <h6 class="location-name mt-2">សៀមរាប</h6>
+                                <img src="asset/image/Serve/Siem Reap.jpg" alt="Siem Reap">
+                            </div>
+                        </div>
+                        <!-- Province 3 -->
+                        <div class="col-6 col-md-3 col-lg-3">
+                            <div class="location-card text-center">
+                                <h6 class="location-name mt-2">ព្រះសីហនុ</h6>
+                                <img src="asset/image/Serve/Preah Sihanouk.jpeg" alt="Sihanoukville">
+                            </div>
+                        </div>
+                        <!-- Province 4 -->
+                        <div class="col-6 col-md-3 col-lg-3">
+                            <div class="location-card text-center">
+                                <h6 class="location-name mt-2">កណ្តាល</h6>
+                                <img src="asset/image/Serve/Kandal.jpg" alt="Kandal">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-start">
+                <!-- First Part: Logo -->
+                <div class="col-md-3 text-center text-md-start mb-4 mb-md-0">
+                    <a href="index.html" class="footer-logo">
+                        <img src="asset/image/logo-red.png" alt="FoodPoint" class="img-fluid" style="max-height: 150px;">
+                    </a>
+                    <p class="mt-3 mb-0 text-light">ក្រុមហ៊ុនជាតិ មោទនភាពជាតិ</p>
+                </div>
+                
+                <!-- Second Part: Download App -->
+                <div class="col-md-3 text-center mb-4 mb-md-0">
+                    <div class="download-app-section">
+                        <h5 class="mb-3">ទាញយកកម្មវិធីរបស់យើង</h5>
+                        <div class="app-badges d-flex flex-column align-items-center gap-2">
+                            <a href="#" class="app-badge">
+                                <img src="asset/image/AppStore Download.png" alt="Download on App Store" class="img-fluid" style="height: 70px;">
+                            </a>
+                            <a href="#" class="app-badge">
+                                <img src="asset/image/Google Playstore Download.png" alt="Get it on Google Play" class="img-fluid" style="height: 70px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Third Part: Social Media -->
+                <div class="col-md-3 text-center mb-4 mb-md-0">
+                    <h5 style="font-size: 1.5rem" class="mb-3">តាមដានយើងខ្ញុំ</h5>
+                    <div class="social-icons d-flex justify-content-center flex-wrap">
+                        <a href="#" class="social-icon facebook mx-1 mb-2">
+                            <ion-icon name="logo-facebook"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon youtube mx-1 mb-2">
+                            <ion-icon name="logo-youtube"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon instagram mx-1 mb-2">
+                            <ion-icon name="logo-instagram"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon twitter mx-1 mb-2">
+                            <ion-icon name="logo-twitter"></ion-icon>
+                        </a>
+                        <a href="#" class="social-icon whatsapp mx-1 mb-2">
+                            <ion-icon name="logo-whatsapp"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Fourth Part: Fast Menu -->
+                <div class="col-md-3 text-center text-md-end">
+                    <h5 style="font-size: 1.5rem;" class="mb-3">មើលរហ័ស</h5>
+                    <ul class="list-unstyled footer-menu">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white text-decoration-none">
+                                <ion-icon name="home-outline" class="me-2"></ion-icon>
+                                ទំព័រដើម
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="career.html" class="text-white text-decoration-none">
+                                <ion-icon name="briefcase-outline" class="me-2"></ion-icon>
+                                ការងារ
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="contactus.html" class="text-white text-decoration-none">
+                                <ion-icon name="call-outline" class="me-2"></ion-icon>
+                                ទំនាក់ទំនង
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Border -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <hr class="border-light">
+                    <p class="text-center mb-0 small">© ២០២៥ រក្សាសិទ្ធិដាច់មុខដោយ FoodPoint Delivery</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+        let cartCount = 0;
+        let activeCartButtons = new Set();
+        let cartItems = JSON.parse(localStorage.getItem('foodpoint_cart')) || [];
+
+        // Initialize cart count from stored items
+        cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
+        updateCartCount();
+
+        // Add to cart functionality
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const foodName = this.getAttribute('data-food');
+                const price = parseFloat(this.getAttribute('data-price'));
+                const image = this.getAttribute('data-image');
+                const restaurant = this.getAttribute('data-restaurant');
+                
+                // Toggle active state
+                if (activeCartButtons.has(this)) {
+                    // Remove from cart
+                    removeFromCart(foodName);
+                    activeCartButtons.delete(this);
+                    this.innerHTML = '<ion-icon name="cart-outline"></ion-icon> បញ្ជាទិញ';
+                    this.classList.remove('btn-success');
+                    this.classList.add('btn-danger');
+                    showNotification(`${foodName} ត្រូវបានដកចេញពីរទេះ!`);
+                } else {
+                    // Add to cart
+                    addToCart(foodName, price, image, restaurant);
+                    activeCartButtons.add(this);
+                    this.innerHTML = '<ion-icon name="checkmark-outline"></ion-icon> បានបញ្ចូល';
+                    this.classList.add('btn-success');
+                    this.classList.remove('btn-danger');
+                    showNotification(`${foodName} ត្រូវបានបញ្ចូលទៅក្នុងរទេះ`);
+                }
+                
+                updateCartCount();
+            });
+        });
+
+        function addToCart(name, price, image, restaurant) {
+            const existingItem = cartItems.find(item => item.name === name);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cartItems.push({
+                    name: name,
+                    price: price,
+                    image: image,
+                    restaurant: restaurant,
+                    quantity: 1
+                });
+            }
+            
+            cartCount++;
+            saveCartToStorage();
+        }
+
+        function removeFromCart(name) {
+            const itemIndex = cartItems.findIndex(item => item.name === name);
+            
+            if (itemIndex !== -1) {
+                if (cartItems[itemIndex].quantity > 1) {
+                    cartItems[itemIndex].quantity -= 1;
+                } else {
+                    cartItems.splice(itemIndex, 1);
+                }
+                cartCount = Math.max(0, cartCount - 1);
+            }
+            
+            saveCartToStorage();
+        }
+
+        function saveCartToStorage() {
+            localStorage.setItem('foodpoint_cart', JSON.stringify(cartItems));
+        }
+
+        function updateCartCount() {
+            document.querySelector('.cart-count').textContent = cartCount;
+            if (cartCount > 0) {
+                document.querySelector('.cart-link').classList.add('has-items');
+            } else {
+                document.querySelector('.cart-link').classList.remove('has-items');
+            }
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            notification.style.cssText = `
+                position: fixed;
+                top: 80px;
+                right: 20px;
+                background: var(--success-green);
+                color: white;
+                padding: 12px 18px;
+                border-radius: 8px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+                z-index: 9999;
+                animation: slideIn 0.3s ease;
+                font-size: 1rem;
+                font-family: font-family: 'Suwannaphum', 'Kantumruy Pro', sans-serif;
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 2000);
+        }
+
+        // Add CSS for animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const merchantCarousel = new bootstrap.Carousel('#merchantCarousel', {
+                interval: 3000, // 3 seconds
+                wrap: true,
+                pause: false
+            });
+        });
+    </script>
+</body>
+</html>
